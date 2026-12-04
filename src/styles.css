@@ -1,0 +1,238 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #403e3c;
+  font-family: "DM Sans", Arial, sans-serif;
+  background: #fbfbfa;
+}
+main {
+  min-height: 100vh;
+  padding: 42px 18px;
+  background: linear-gradient(135deg, #fff 0%, #f7f8f8 100%);
+}
+.eyebrow {
+  max-width: 1080px;
+  margin: 0 auto 16px;
+  color: #777;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 1080px;
+  margin: auto;
+}
+.card {
+  overflow: hidden;
+  border: 2px solid #eee;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgb(40 40 40 / 8%);
+}
+.image-area {
+  height: 350px;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  background: #f4f4f3;
+  border-radius: 16px 16px 10px 10px;
+  margin: 4px;
+}
+.image-area img {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.product-visual {
+  position: relative;
+  width: 66px;
+  height: 120px;
+  border-radius: 8px 8px 12px 12px;
+  background: linear-gradient(
+    105deg,
+    #774a3c 0 14%,
+    #a4725e 31%,
+    #74453b 74%,
+    #563832
+  );
+  box-shadow: 14px 8px 13px rgb(0 0 0 / 20%);
+}
+.product-visual::after {
+  content: "";
+  position: absolute;
+  inset: 4px auto 5px 6px;
+  width: 7px;
+  border-radius: 8px;
+  background: rgb(255 255 255 / 22%);
+}
+.bottle-cap {
+  position: absolute;
+  top: -13px;
+  left: 13px;
+  width: 40px;
+  height: 16px;
+  border-radius: 3px 3px 1px 1px;
+  background: repeating-linear-gradient(90deg, #ddd 0 3px, #b8b8b8 3px 5px);
+}
+.bottle-label {
+  position: absolute;
+  z-index: 1;
+  top: 22px;
+  left: 4px;
+  width: 58px;
+  min-height: 61px;
+  padding: 7px 5px;
+  color: #57403a;
+  background: #f5eddf;
+  font-size: 6px;
+  line-height: 1.45;
+}
+.bottle-label strong {
+  display: block;
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+.bottle-label span {
+  white-space: pre-line;
+}
+.sleep {
+  background: linear-gradient(100deg, #1f2024, #4a4248 35%, #231f21 78%);
+}
+.sleep .bottle-label {
+  background: #eee6eb;
+  color: #494047;
+}
+.collagen {
+  width: 88px;
+  height: 116px;
+  border-radius: 3px 3px 12px 12px;
+  background: linear-gradient(100deg, #232d2d, #172324 30%, #0e1a1b 76%);
+}
+.collagen .bottle-cap {
+  left: 16px;
+  width: 56px;
+  height: 8px;
+  top: -7px;
+  background: #101919;
+}
+.collagen .bottle-label {
+  top: 13px;
+  left: 5px;
+  width: 78px;
+  height: 85px;
+  padding-top: 12px;
+  color: #1e4254;
+  background: linear-gradient(#b4dfec, #4e9abc);
+}
+.card-content {
+  padding: 4px 18px 17px;
+}
+h2 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+.rating {
+  margin: 7px 0 8px;
+  color: #e3b145;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+.rating small {
+  margin-left: 5px;
+  color: #8a8987;
+  font-size: 11px;
+  letter-spacing: 0;
+}
+.description {
+  height: 52px;
+  margin: 0;
+  color: #605f5d;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.pills {
+  display: flex;
+  gap: 5px;
+  min-height: 37px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.pills span {
+  padding: 4px 7px;
+  border-radius: 20px;
+  color: #696866;
+  background: #f2f2f1;
+  font-size: 12px;
+  white-space: nowrap;
+}
+dl {
+  margin: 8px 0 15px;
+  padding-top: 11px;
+  border-top: 1px solid #ececeb;
+  font-size: 14px;
+}
+dl div {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+}
+dt {
+  font-weight: 600;
+}
+dd {
+  margin: 0;
+  color: #777;
+}
+button {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #e1e1df;
+  border-radius: 24px;
+  color: #403e3c;
+  background: #fff;
+  font:
+    700 14px "DM Sans",
+    sans-serif;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.reviews {
+  font-size: 16px;
+  color: black;
+}
+
+button:hover {
+  color: #fff;
+  background: #403e3c;
+  border-color: #403e3c;
+}
+@media (max-width: 720px) {
+  .cards {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+  }
+  .card {
+    display: grid;
+    grid-template-columns: 42% 58%;
+  }
+  .image-area {
+    margin: 4px 0 4px 4px;
+    border-radius: 15px 7px 7px 15px;
+  }
+  .card-content {
+    padding-top: 18px;
+  }
+}
